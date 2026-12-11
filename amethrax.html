@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barrow Deeps – Amethrax</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#121417;--panel:#1b1f24;--panel2:#232931;--text:#e6e1d6;--muted:#a8a294;
+--gold:#d9b25f;--accent:#7fb3d5;--border:#333b45;--tldr:#2a2416;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{position:sticky;top:0;z-index:10;background:#0d0f12;border-bottom:1px solid var(--border)}
+.bar{max-width:1040px;margin:0 auto;padding:10px 16px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.brand{font-weight:700;color:var(--gold);text-decoration:none;margin-right:8px;white-space:nowrap}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:6px;font-size:14px}
+nav a:hover{color:var(--text);background:var(--panel2)}
+nav a.active{color:#121417;background:var(--gold);font-weight:600}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:30px;line-height:1.25;margin:8px 0 4px;color:var(--gold)}
+h2{font-size:22px;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+h3{font-size:18px;margin:24px 0 8px}
+p,li{max-width:78ch}
+a{color:var(--accent)}
+strong{color:#fff}
+.meta{color:var(--muted);font-size:14px;margin:0 0 8px}
+.tldr{background:var(--tldr);border:1px solid #5a4a22;border-left:4px solid var(--gold);
+border-radius:8px;padding:4px 20px 12px;margin:20px 0 8px}
+.tldr h2{border:0;margin-top:14px;color:var(--gold)}
+.table-wrap{overflow-x:auto;margin:14px 0;border:1px solid var(--border);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--panel)}
+th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--border)}
+th{background:var(--panel2);color:var(--gold);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;color:#fff;min-width:9em}
+ul,ol{padding-left:22px}
+li{margin:3px 0}
+footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
+@media (max-width:600px){h1{font-size:24px}body{font-size:15px}main{padding-top:16px}}
+</style>
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="index.html">Barrow Deeps</a><nav><a href="index.html">Overview</a><a href="chillhowl.html">Chillhowl</a><a href="elder-tangleclaw.html">Elder Tangleclaw</a><a href="khalith.html">Khalith</a><a href="well-of-sorrow.html">Well of Sorrow</a><a href="amethrax.html" class="active">Amethrax</a></nav></div></header>
+<main>
+<h1>Barrow Deeps – Amethrax</h1>
+<p class="meta">Updated Dec 11, 2026</p>
+<section class="tldr"><h2>TL;DR</h2>
+<ul>
+<li><strong>Clear the Frost Giants in the room first.</strong></li>
+<li><strong>Two tanks:</strong> active tank stands at the wall facing it; swap after EVERY Crystal Breaker (big frontal + knockback + threat reset).</li>
+<li><strong>Everyone else stands behind the boss,</strong> never in front.</li>
+<li><strong>Crystals:</strong> each minute a huge crystal appears and burns anyone near it. Walk the raid clockwise to clean floor; a full room means a wipe.</li>
+<li><strong>Geode Pulse ×2</strong> is the raid damage: healers pre-heal.</li>
+<li><strong>Bring:</strong> Greater Arcane Protection Potions; tank cooldowns for the double Breaker.</li>
+</ul>
+<p>Read the rest for the one-minute cycle, numbers and role details.</p></section>
+
+<p>The active tank faces the wall, everyone else stands behind the boss, tanks swap after every Crystal Breaker, and the raid walks clockwise away from each new crystal. 2 tanks, 2–3 healers, 5–6 DPS. ~860k health (not changed by the 10 December nerf), kill ~2:45. Arcane raid damage, Physical tank damage. Of this boss's abilities, the 10 December hotfix only lowered Geode Pulse (−10%); boss auto-attacks are also 25% weaker raid-wide.</p>
+<p><strong>Before the pull:</strong> clear the Frost Giants in the room. One joined a week 1 wipe with Frost Aura and Frost Nova and killed five players.</p>
+<h2>One-minute cycle</h2>
+<ol>
+<li>Geode Pulse ×2 (raid damage)</li>
+<li>Amethyst Attunement (3 s warning)</li>
+<li>Crystal Breaker ×3 (tank swap after each)</li>
+<li>Amethyst Expulsion (new crystal)</li>
+<li>Repeat</li>
+</ol>
+<h2>Abilities (post-nerf)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Ability</th>
+<th>What it does</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Geode Pulse</td>
+<td>1.9 s cast, twice in a row: ~1,125 Arcane to the raid (−10% on 10 Dec), then a short DoT. About half of all damage taken</td>
+<td>Healers top up before and between pulses</td>
+</tr>
+<tr>
+<td>Crystal Breaker</td>
+<td>1 s cast, ~7,800 Physical frontal cone with knockback; resets the target's threat. Not changed by the nerf</td>
+<td>Tank back to the wall; swap after each one</td>
+</tr>
+<tr>
+<td>Jagged Wounds</td>
+<td>Each Breaker makes the next one hit 50% harder for 20 s</td>
+<td>Never take two in a row without a defensive</td>
+</tr>
+<tr>
+<td>Amethyst Attunement / Expulsion</td>
+<td>3 s casts: pulls the room crystals in, then leaves a huge Unstable Amethyst</td>
+<td>Move away when it appears</td>
+</tr>
+<tr>
+<td>Unstable Amethyst</td>
+<td>~625 Arcane per second near a crystal; crystals stay all fight</td>
+<td>Walk clockwise to clean floor. A full room is the soft enrage</td>
+</tr>
+<tr>
+<td>Crystal Revenants</td>
+<td>Adds near 15%</td>
+<td>Ignore, burn the boss</td>
+</tr>
+<tr>
+<td>Not seen yet</td>
+<td>Amethyst Cleave (~21,600 Physical split among targets), Amethyst Empowerment</td>
+<td>Watch for them</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Tanks (two)</h2>
+<ul>
+<li>Active tank at the outer edge, back to the wall, so the knockback cannot throw you across the room.</li>
+<li>Swap after each Breaker: Tank A takes hits 1 and 3, Tank B takes hit 2. Whoever takes two in a cycle uses a defensive on the second.</li>
+<li>Off-tank stands behind the boss with the raid, taunt ready the instant the Breaker lands (threat is reset).</li>
+<li>In week 1 one tank died and the other solo-tanked the last 40% by rotating defensives. Possible later with gear; bring two for now.</li>
+</ul>
+<h2>Healers</h2>
+<ul>
+<li>Geode Pulse is the healing check: pre-heal, recover in the gap between the two pulses.</li>
+<li>Spot-heal the active tank after each Breaker (~7,800 before mitigation, +50% if stacked).</li>
+<li>Stay out of crystal range and move with the raid.</li>
+</ul>
+<h2>Melee</h2>
+<ul>
+<li>Always behind the boss, never in front: the frontal and knockback are for the tank only.</li>
+<li>Move clockwise with the raid after each crystal; be clear before it finishes.</li>
+</ul>
+<h2>Ranged</h2>
+<ul>
+<li>Behind the boss, inside the room, with the off-tank.</li>
+<li>Rotate clockwise with the raid; never stand near an Unstable Amethyst for uptime.</li>
+</ul>
+<h2>Raid leader and consumables</h2>
+<ul>
+<li>Greater Arcane Protection Potion for everyone; no Arcane resistance aura or totem exists. Flask of Chromatic Resistance as an option.</li>
+<li>Call each crystal and the direction to move.</li>
+<li>Tanks: Greater Stoneshield Potion, healthstones, Shield Wall/Last Stand for the double-Breaker cycle.</li>
+</ul>
+<h2>Loot reported</h2>
+<p>Strataspike, Crystalline Rampart, Ring of Violet Diamonds, Corrupted Amethrax Shard (door key part).</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://worldofwarcraft.blizzard.com/en-gb/news/24315281/wow-forever-hotfixes-december-9-2026" target="_blank" rel="noopener">Blizzard hotfixes, 10 December 2026</a></li>
+<li><a href="https://umbralmarket.com/forever/guides/barrow-deeps/amethrax" target="_blank" rel="noopener">Umbral Market: Amethrax</a></li>
+<li><a href="https://www.method.gg/wow-forever/raids/the-barrow-deeps/amethrax" target="_blank" rel="noopener">Method: Amethrax</a></li>
+<li><a href="https://mmonerds.com/guides/the-barrow-deeps-raid-guide-wow-forever/" target="_blank" rel="noopener">MMONerds: Barrow Deeps raid guide</a></li>
+<li><a href="https://www.youtube.com/watch?v=h7NFumzqjhs" target="_blank" rel="noopener">Kesslive week 1 video</a></li>
+</ul>
+</main>
+<footer>Feit men farlig &middot; Barrow Deeps tactics &middot; Numbers include Blizzard's 10 December 2026 hotfix and may change with later tuning.</footer>
+</body>
+</html>
