@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hyjal Summit raid tactics</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#121417;--panel:#1b1f24;--panel2:#232931;--text:#e6e1d6;--muted:#a8a294;
+--gold:#d9b25f;--accent:#7fb3d5;--border:#333b45;--tldr:#2a2416;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{position:sticky;top:0;z-index:10;background:#0d0f12;border-bottom:1px solid var(--border)}
+.bar{max-width:1040px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.bar+.bar{padding-top:0}
+.brand{font-weight:700;color:var(--gold);text-decoration:none;margin-right:8px;white-space:nowrap}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:6px;font-size:14px}
+nav a:hover{color:var(--text);background:var(--panel2)}
+nav.raids a{font-weight:600}
+nav.raids a.active{color:var(--text);background:var(--panel2);box-shadow:inset 0 -2px 0 var(--gold)}
+nav.bosses a.active{color:#121417;background:var(--gold);font-weight:600}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:30px;line-height:1.25;margin:8px 0 4px;color:var(--gold)}
+h2{font-size:22px;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+h3{font-size:18px;margin:24px 0 8px}
+p,li{max-width:78ch}
+a{color:var(--accent)}
+strong{color:#fff}
+.meta{color:var(--muted);font-size:14px;margin:0 0 8px}
+.tldr{background:var(--tldr);border:1px solid #5a4a22;border-left:4px solid var(--gold);
+border-radius:8px;padding:4px 20px 12px;margin:20px 0 8px}
+.tldr h2{border:0;margin-top:14px;color:var(--gold)}
+.table-wrap{overflow-x:auto;margin:14px 0;border:1px solid var(--border);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--panel)}
+th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--border)}
+th{background:var(--panel2);color:var(--gold);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;color:#fff;min-width:9em}
+ul,ol{padding-left:22px}
+li{margin:3px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px 20px}
+.card h2{margin:0 0 2px;border:0;padding:0}
+.card h2 a{color:var(--gold);text-decoration:none}
+.card .sub{color:var(--muted);font-size:14px;margin:0 0 10px}
+.card ul{margin:0;padding-left:18px}
+footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
+@media (max-width:600px){header{position:static}h1{font-size:24px}body{font-size:15px}main{padding-top:16px}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar"><a class="brand" href="index.html">Feit men farlig &middot; Raids</a><nav class="raids"><a href="barrow-deeps.html">Barrow Deeps</a><a href="hyjal-summit.html" class="active">Hyjal Summit</a></nav></div>
+<div class="bar"><nav class="bosses"><a href="hyjal-summit.html" class="active">Overview</a><a href="hyjal-bandalar.html">Bandalar</a><a href="hyjal-ancient-of-decay.html">Ancient of Decay</a><a href="hyjal-time-lost-battalion.html">Battalion</a><a href="hyjal-sylvestris-dusksong.html">Sylvestris</a><a href="hyjal-old-gloomlurker.html">Gloomlurker</a><a href="hyjal-gharalis.html">Gharalis</a><a href="hyjal-kathris.html">Kathris</a><a href="hyjal-anara-chillwind.html">Anara</a><a href="hyjal-elder-minderel.html">Minderel</a><a href="hyjal-tracker-stillwind.html">Stillwind</a><a href="hyjal-council-of-thorns.html">Council</a><a href="hyjal-nythus.html">Nythus</a><a href="hyjal-wild-king.html">Wild King</a></nav></div>
+</header>
+<main>
+<h1>Hyjal Summit raid tactics</h1>
+<p class="meta">Updated Dec 12, 2026</p>
+<section class="tldr"><h2>TL;DR</h2>
+<ul>
+<li><strong>Order:</strong> Bandalar → three wings in any order → Council of Thorns → Nythus → The Wild King. 20 players, 13 bosses.</li>
+<li><strong>Nature resistance</strong> helps on six bosses; bring every kind of dispel (Magic, Curse, Poison, Disease).</li>
+<li><strong><a href="hyjal-bandalar.html">Bandalar</a>:</strong> boss faces away; off-tank drags Treants onto him; bombed players spread 10 yd; dispel roots.</li>
+<li><strong><a href="hyjal-ancient-of-decay.html">Ancient of Decay</a>:</strong> tanks swap on breath; walk away before your Mycosis dispel; move to clean ground.</li>
+<li><strong><a href="hyjal-time-lost-battalion.html">Time-Lost Battalion</a>:</strong> three commanders; never in front of Basaltus; break Astraea's shield; taunt Vaelorian on return.</li>
+<li><strong><a href="hyjal-sylvestris-dusksong.html">Sylvestris Dusksong</a>:</strong> shared health with her bird; switch to the bird during Elune's Grace.</li>
+<li><strong><a href="hyjal-old-gloomlurker.html">Old Gloomlurker</a>:</strong> stay in the water; kill Horrors in 20 s; taunt after Mournful Blow; ranged 30 yd out.</li>
+<li><strong><a href="hyjal-gharalis.html">Gharalis the Abyssal</a>:</strong> swap on Bite; avoid acid; wash Miasma in the water; damage on Kathris carries over.</li>
+<li><strong><a href="hyjal-kathris.html">Kathris the Haunted</a>:</strong> kick every Shriek; swap every bolt; AoE souls before they reach her.</li>
+<li><strong><a href="hyjal-anara-chillwind.html">Anara Chillwind</a>:</strong> circle the room one way; marks dispelled at the edge; dodge Starfall; kill before Singularity.</li>
+<li><strong><a href="hyjal-elder-minderel.html">Elder Minderel</a>:</strong> heal Ala'ro to full first; three tanks; decurse Enfeeble; burn on Crystallize.</li>
+<li><strong><a href="hyjal-tracker-stillwind.html">Tracker Stillwind</a>:</strong> 4:30 berserk; walk into Howling Wind; avoid traps; swap on Pierce Armor.</li>
+<li><strong><a href="hyjal-council-of-thorns.html">Council of Thorns</a>:</strong> four tanks, druids 20 yd apart; kick Tranquility; swap off Barkskin; dodge Hurricane.</li>
+<li><strong><a href="hyjal-nythus.html">Nythus the Dreambound</a>:</strong> healing fight; kill brambles fast; spread in pairs; burn on Dreamless Waking.</li>
+<li><strong><a href="hyjal-wild-king.html">The Wild King</a>:</strong> ~8 min; top raid before Dreamfall; kill Wild Spirits; stay out of pools; swap on Laceration.</li>
+</ul>
+<p>Read the rest for prep and nerfs; each boss link opens that boss's own page with role details.</p></section>
+
+<h2>Overview</h2>
+<p>Kill Bandalar, clear the three wings in any order, then finish with Council of Thorns, Nythus and The Wild King in the Rootspire. Hyjal Summit is a 20-player, level 60 raid with 13 bosses, a weekly lockout and no attunement or reputation gate. Blizzard nerfed it on 10 December; numbers in the boss docs include that hotfix.</p>
+<p><strong>Entrance:</strong> gate at the east end of the Summit of Eternity in Mount Hyjal, about 89, 32. Fly to the Summit of Eternity flight point (68.6, 44.1) and ride east. You zone in on the west side of the Rootspire.</p>
+<p><strong>Layout:</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Bosses</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Start (Rootspire)</td>
+<td>Bandalar</td>
+<td>Opens the three wings</td>
+</tr>
+<tr>
+<td>Verdant Labyrinth (east)</td>
+<td>Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong</td>
+<td>Nature-heavy; two tanks</td>
+</tr>
+<tr>
+<td>The Undergrove (north)</td>
+<td>Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted</td>
+<td>Kathris is in the Burial Chamber after Gharalis and starts at ~40% health</td>
+</tr>
+<tr>
+<td>Southern Peaks (south, snowy)</td>
+<td>Anara Chillwind, Elder Minderel, Tracker Stillwind</td>
+<td>Anara is one of the hardest bosses; Minderel wants three tanks</td>
+</tr>
+<tr>
+<td>Rootspire (final)</td>
+<td>Council of Thorns, Nythus the Dreambound, The Wild King</td>
+<td>Opens after all nine wing bosses. Council needs four tanks</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Suggested order:</strong> Bandalar → Verdant Labyrinth → Undergrove → Southern Peaks → Council → Nythus → The Wild King. Any wing order works. Anara Chillwind, Council of Thorns, The Wild King and Kathris are the bosses that stop most guilds, so leave them for when the raid is warm.</p>
+<p><strong>Comp:</strong> 2 tanks, 4–5 healers, 13–14 DPS as the base. Bring four tank-capable players for Council and three for Minderel; the first Nythus kill used six healers. Every wing needs Magic, Curse, Poison and Disease removal, so bring Priests, Paladins, Shamans, Mages and Druids.</p>
+<h2>Raid prep</h2>
+<p>Nature is the main damage school in this raid, so Nature resistance pays off on six of the 13 bosses. World buffs fall off when you zone in.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Boss</th>
+<th>Main damage</th>
+<th>Resistance / totem / aura</th>
+<th>Dispels needed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bandalar</td>
+<td>Nature</td>
+<td>Nature Resistance Totem, Aspect of the Wild</td>
+<td>Magic (Entangling Roots)</td>
+</tr>
+<tr>
+<td>Ancient of Decay</td>
+<td>Nature</td>
+<td>Nature Resistance</td>
+<td>Disease (Mycosis; not Druids)</td>
+</tr>
+<tr>
+<td>Time-Lost Battalion</td>
+<td>Fire, Arcane, Physical</td>
+<td>Fire Resistance Totem/Aura for Vaelorian</td>
+<td>Magic (Fel Kindling, Arcane Bloom), Curse (Curse of the Mountain)</td>
+</tr>
+<tr>
+<td>Sylvestris Dusksong</td>
+<td>Physical</td>
+<td>None useful</td>
+<td>Magic where possible (Stormwraith debuffs)</td>
+</tr>
+<tr>
+<td>Old Gloomlurker</td>
+<td>Physical</td>
+<td>None useful</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Gharalis the Abyssal</td>
+<td>Raid-wide DoT</td>
+<td>None listed</td>
+<td>Purge/Dispel Magic on Abyssal Shield</td>
+</tr>
+<tr>
+<td>Kathris the Haunted</td>
+<td>Shadow</td>
+<td>Prayer of Shadow Protection, Shadow Protection Potion</td>
+<td>Curse (Tortured Mind); fear protection</td>
+</tr>
+<tr>
+<td>Anara Chillwind</td>
+<td>Arcane, then Shadow</td>
+<td>Shadow Protection in the Umbral phase</td>
+<td>Magic (Lunar/Umbral Mark, at the edge)</td>
+</tr>
+<tr>
+<td>Elder Minderel</td>
+<td>Arcane, Shadow, Nature</td>
+<td>Mixed</td>
+<td>Curse (Enfeeble), Poison (Bloom), Disease (Wither)</td>
+</tr>
+<tr>
+<td>Tracker Stillwind</td>
+<td>Physical, Frost</td>
+<td>Frost Resistance Totem/Aura</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Council of Thorns</td>
+<td>Nature, Arcane</td>
+<td>Nature Resistance</td>
+<td>Curse (Enfeeble), Poison (Bloom); interrupts; Tranquilizing Shot</td>
+</tr>
+<tr>
+<td>Nythus the Dreambound</td>
+<td>Nature</td>
+<td>Nature Resistance, Greater Nature Protection Potion</td>
+<td>None</td>
+</tr>
+<tr>
+<td>The Wild King</td>
+<td>Nature</td>
+<td>Nature Resistance Totem, Tremor Totem, Grounding Totem</td>
+<td>Poison (Malignancy), Magic (Dreadful Screech)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Flasks (one at a time):</strong> Natural flasks (+30 Stamina plus 2% of one stat, Hyjal zones only, persist through death) for melee and hunters; Titans for tanks, Supreme Power for casters, Distilled Wisdom for healers. Chromatic Resistance (+25 all magic schools) is an option for the Nature bosses.</p>
+<p><strong>Other:</strong> Greater Nature Protection Potions (Bandalar, Nythus, Wild King), Major Mana Potions, healthstones, Greater Stoneshield for tanks. Engineers: Goblin Sapper Charges or dynamite for Treant packs on Bandalar and Council.</p>
+<h2>December 10 nerfs</h2>
+<p>Blizzard's 10 December hotfix cut enemy melee damage by 25% across Hyjal Summit and softened most of the early and mid bosses; the Rootspire bosses were barely touched, by design. No newer raid hotfix was posted as of 11 December.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Target</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All enemies</td>
+<td>Melee damage −25%</td>
+</tr>
+<tr>
+<td>Bandalar</td>
+<td>Health −20%, Treants health −20%, Thorns Aura damage −15%</td>
+</tr>
+<tr>
+<td>Ancient of Decay</td>
+<td>Health −20%, Mycosis damage −20%</td>
+</tr>
+<tr>
+<td>Time-Lost Battalion</td>
+<td>Chaotic Attack and Phasic Rend damage −10%</td>
+</tr>
+<tr>
+<td>Old Gloomlurker</td>
+<td>Mist-Forgotten Horrors health −25%, Gruesome Wail damage −10%</td>
+</tr>
+<tr>
+<td>Gharalis the Abyssal</td>
+<td>Boiling Scream initial hit −10%, its DoT −20%</td>
+</tr>
+<tr>
+<td>Anara Chillwind</td>
+<td>Health −20%, Lunar Cascade damage −20%, Singularity DoT −20%; Starfall lands 0.5 s later, has a ground marker, and aims where the cast finishes</td>
+</tr>
+<tr>
+<td>Elder Minderel</td>
+<td>Minderel and Ala'ro health −10%, Moonfire damage −10%</td>
+</tr>
+<tr>
+<td>The Wild King</td>
+<td>Dreamfall damage −10%; fixed Dreamfall and Convoke the Spirits sometimes not happening</td>
+</tr>
+<tr>
+<td>Trash</td>
+<td>Snow Giant Frostbolt Volley hits 10 targets (was 15) but 20% harder and less often; Frost Nova −50%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Not changed beyond the melee cut: Sylvestris Dusksong, Kathris the Haunted, Tracker Stillwind, Council of Thorns, Nythus the Dreambound. Note the Wild King fix makes Dreamfall and Convoke reliable, so that fight can feel harder than kills from 10 December.</p>
+<h2>Boss summary</h2>
+<p>Anara Chillwind, Kathris, Council of Thorns and The Wild King are the bosses that stop most guilds; plan the night around them.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Boss</th>
+<th>Wing</th>
+<th>Tanks</th>
+<th>Length</th>
+<th>Damage</th>
+<th>What wipes you</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bandalar</td>
+<td>Start</td>
+<td>2</td>
+<td>~3 min</td>
+<td>Nature</td>
+<td>Stacked Heaven's Wrath bombs</td>
+</tr>
+<tr>
+<td>Ancient of Decay</td>
+<td>Verdant Labyrinth</td>
+<td>2</td>
+<td>~3–3.5 min</td>
+<td>Nature</td>
+<td>Fungus under the raid from careless dispels</td>
+</tr>
+<tr>
+<td>Time-Lost Battalion</td>
+<td>Verdant Labyrinth</td>
+<td>2</td>
+<td>~4.5–5 min</td>
+<td>Fire, Arcane</td>
+<td>Boulder Toss, Prismatic Aegis not broken</td>
+</tr>
+<tr>
+<td>Sylvestris Dusksong</td>
+<td>Verdant Labyrinth</td>
+<td>2</td>
+<td>~4–4.5 min</td>
+<td>Physical</td>
+<td>Hitting her through Elune's Grace</td>
+</tr>
+<tr>
+<td>Old Gloomlurker</td>
+<td>Undergrove</td>
+<td>2</td>
+<td>~3 min</td>
+<td>Physical</td>
+<td>Horrors left alive, leaving the water</td>
+</tr>
+<tr>
+<td>Gharalis the Abyssal</td>
+<td>Undergrove</td>
+<td>2</td>
+<td>~3 min</td>
+<td>Mixed</td>
+<td>Acid and Boiling Scream stacking</td>
+</tr>
+<tr>
+<td>Kathris the Haunted</td>
+<td>Undergrove</td>
+<td>2</td>
+<td>~3 min</td>
+<td>Shadow</td>
+<td>Missed Shriek kicks, souls reaching her</td>
+</tr>
+<tr>
+<td>Anara Chillwind</td>
+<td>Southern Peaks</td>
+<td>2</td>
+<td>~2.5 min</td>
+<td>Arcane, Shadow</td>
+<td>Marks dispelled in the raid, Singularity</td>
+</tr>
+<tr>
+<td>Elder Minderel</td>
+<td>Southern Peaks</td>
+<td>3</td>
+<td>~5 min</td>
+<td>Arcane, Shadow, Nature</td>
+<td>Ala'ro not healed in time</td>
+</tr>
+<tr>
+<td>Tracker Stillwind</td>
+<td>Southern Peaks</td>
+<td>2</td>
+<td>~3.5 min</td>
+<td>Physical, Frost</td>
+<td>Howling Wind off the edge, 4:30 berserk</td>
+</tr>
+<tr>
+<td>Council of Thorns</td>
+<td>Rootspire</td>
+<td>4</td>
+<td>~4–5 min</td>
+<td>Nature, Arcane</td>
+<td>Druids too close, Tranquility not kicked</td>
+</tr>
+<tr>
+<td>Nythus the Dreambound</td>
+<td>Rootspire</td>
+<td>2</td>
+<td>~5–6 min</td>
+<td>Nature</td>
+<td>Healer mana, brambles finishing</td>
+</tr>
+<tr>
+<td>The Wild King</td>
+<td>Rootspire</td>
+<td>2</td>
+<td>~8 min</td>
+<td>Nature</td>
+<td>Wild Spirits, Dreamfall on a low raid</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Open questions</h2>
+<ul>
+<li>Exact boss health after the nerf for most bosses (only percentages are published).</li>
+<li>Which Council druid is the healer and which is the melee druid.</li>
+<li>Berserk timers, apart from Tracker Stillwind (4:30).</li>
+<li>The Wild King's form order before 60%; some forms (Silken Tomb, Thunder Lizard) didn't show up in the fastest kill.</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://worldofwarcraft.blizzard.com/en-gb/news/24315281/wow-forever-hotfixes-december-9-2026" target="_blank" rel="noopener">Blizzard: WoW Forever hotfixes, 10 December 2026</a></li>
+<li><a href="https://conquestcapped.com/guides/wow-forever/wow-forever-hyjal-summit-guide/" target="_blank" rel="noopener">Conquest Capped: Hyjal Summit guide</a> (per-boss guides, updated 11 Dec)</li>
+<li><a href="https://bytetavern.com/wow-forever-hyjal-summit-raid-guide/" target="_blank" rel="noopener">ByteTavern: Hyjal Summit raid guide</a></li>
+<li><a href="https://www.warcrafttavern.com/forever/guides/hyjal-summit/" target="_blank" rel="noopener">Warcraft Tavern: Hyjal Summit</a></li>
+<li><a href="https://umbralmarket.com/forever/guides/hyjal-summit" target="_blank" rel="noopener">Umbral Market: Hyjal Summit</a></li>
+<li><a href="https://www.method.gg/wow-forever/raids/hyjal-summit/bandalar" target="_blank" rel="noopener">Method: Bandalar</a></li>
+<li><a href="https://talentsforever.com/raids/hyjal-summit/the-wild-king" target="_blank" rel="noopener">Talents Forever: The Wild King</a></li>
+<li><a href="https://eu.forums.blizzard.com/en/wow/t/hyjal-summit-what-the-logs-show-about-each-boss-free-notes-all-13/649849" target="_blank" rel="noopener">Blizzard forums: what the logs show about each boss</a></li>
+</ul>
+</main>
+<footer>Feit men farlig &middot; WoW: Forever raid tactics &middot; Numbers include Blizzard's 10 December 2026 hotfix and may change with later tuning.</footer>
+</body>
+</html>

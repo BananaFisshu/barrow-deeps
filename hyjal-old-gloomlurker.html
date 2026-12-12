@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hyjal Summit – Old Gloomlurker</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#121417;--panel:#1b1f24;--panel2:#232931;--text:#e6e1d6;--muted:#a8a294;
+--gold:#d9b25f;--accent:#7fb3d5;--border:#333b45;--tldr:#2a2416;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{position:sticky;top:0;z-index:10;background:#0d0f12;border-bottom:1px solid var(--border)}
+.bar{max-width:1040px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.bar+.bar{padding-top:0}
+.brand{font-weight:700;color:var(--gold);text-decoration:none;margin-right:8px;white-space:nowrap}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:6px;font-size:14px}
+nav a:hover{color:var(--text);background:var(--panel2)}
+nav.raids a{font-weight:600}
+nav.raids a.active{color:var(--text);background:var(--panel2);box-shadow:inset 0 -2px 0 var(--gold)}
+nav.bosses a.active{color:#121417;background:var(--gold);font-weight:600}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:30px;line-height:1.25;margin:8px 0 4px;color:var(--gold)}
+h2{font-size:22px;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+h3{font-size:18px;margin:24px 0 8px}
+p,li{max-width:78ch}
+a{color:var(--accent)}
+strong{color:#fff}
+.meta{color:var(--muted);font-size:14px;margin:0 0 8px}
+.tldr{background:var(--tldr);border:1px solid #5a4a22;border-left:4px solid var(--gold);
+border-radius:8px;padding:4px 20px 12px;margin:20px 0 8px}
+.tldr h2{border:0;margin-top:14px;color:var(--gold)}
+.table-wrap{overflow-x:auto;margin:14px 0;border:1px solid var(--border);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--panel)}
+th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--border)}
+th{background:var(--panel2);color:var(--gold);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;color:#fff;min-width:9em}
+ul,ol{padding-left:22px}
+li{margin:3px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px 20px}
+.card h2{margin:0 0 2px;border:0;padding:0}
+.card h2 a{color:var(--gold);text-decoration:none}
+.card .sub{color:var(--muted);font-size:14px;margin:0 0 10px}
+.card ul{margin:0;padding-left:18px}
+footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
+@media (max-width:600px){header{position:static}h1{font-size:24px}body{font-size:15px}main{padding-top:16px}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar"><a class="brand" href="index.html">Feit men farlig &middot; Raids</a><nav class="raids"><a href="barrow-deeps.html">Barrow Deeps</a><a href="hyjal-summit.html" class="active">Hyjal Summit</a></nav></div>
+<div class="bar"><nav class="bosses"><a href="hyjal-summit.html">Overview</a><a href="hyjal-bandalar.html">Bandalar</a><a href="hyjal-ancient-of-decay.html">Ancient of Decay</a><a href="hyjal-time-lost-battalion.html">Battalion</a><a href="hyjal-sylvestris-dusksong.html">Sylvestris</a><a href="hyjal-old-gloomlurker.html" class="active">Gloomlurker</a><a href="hyjal-gharalis.html">Gharalis</a><a href="hyjal-kathris.html">Kathris</a><a href="hyjal-anara-chillwind.html">Anara</a><a href="hyjal-elder-minderel.html">Minderel</a><a href="hyjal-tracker-stillwind.html">Stillwind</a><a href="hyjal-council-of-thorns.html">Council</a><a href="hyjal-nythus.html">Nythus</a><a href="hyjal-wild-king.html">Wild King</a></nav></div>
+</header>
+<main>
+<h1>Hyjal Summit – Old Gloomlurker</h1>
+<p class="meta">Updated Dec 12, 2026</p>
+<section class="tldr"><h2>TL;DR</h2>
+<ul>
+<li><strong>Fight in the lake: leaving the water resets the encounter.</strong></li>
+<li><strong>Mist hides everyone not next to you,</strong> the boss included; stay with your group.</li>
+<li><strong>Kill every Mist-Forgotten Horror within ~20 s;</strong> its damage hits the whole raid at any range.</li>
+<li><strong>Mournful Blow knocks the tank back and wipes threat:</strong> off-tank taunts at once.</li>
+<li><strong>Off-tank holds the Foglurker far from the boss;</strong> his fog heals anything near him.</li>
+<li><strong>Ranged stay 30+ yd out</strong> for Gruesome Wail.</li>
+</ul>
+<p>Read the rest for numbers and role details.</p></section>
+
+<p>The Undergrove (north wing), in the lake. 2 tanks, about 3 minutes, no phases. Mostly Physical damage. After the 10 December nerf the Horrors have 25% less health and Gruesome Wail does 10% less damage.</p>
+<h2>Abilities (post-nerf)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Ability</th>
+<th>What it does</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Unnerving Mist</td>
+<td>Hides everyone and everything that isn't close to you, the boss too</td>
+<td>Move as groups; call positions in voice</td>
+</tr>
+<tr>
+<td>Mournful Blow</td>
+<td>~every 40 s, knocks the main tank back and drops their threat to zero</td>
+<td>Off-tank taunts immediately</td>
+</tr>
+<tr>
+<td>Gruesome Wail</td>
+<td>Instant, 1,874 Physical to all players within 30 yd of the boss</td>
+<td>Ranged beyond 30 yd; heal melee after</td>
+</tr>
+<tr>
+<td>Beseech the Mists</td>
+<td>3 s cast, summons a Mist-Forgotten Horror (~56k HP) at a random spot; it channels Writhing Agony on the whole raid until dead</td>
+<td>Kill it first, within ~20 s</td>
+</tr>
+<tr>
+<td>Renewing Fog</td>
+<td>Heals the boss 10% of max health per second while nearby; adds next to him heal almost instantly</td>
+<td>Keep adds away from him</td>
+</tr>
+<tr>
+<td>Foglurker (add)</td>
+<td>Elite, ~1.2M HP, joins early, hits hard</td>
+<td>Off-tank holds it far from the boss</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Tanks</h2>
+<ul>
+<li><strong>Main tank:</strong> walk in first to find him, face him away from the group, and keep your back clear, since Mournful Blow knocks you that way.</li>
+<li><strong>Off-tank:</strong> hold the Foglurker far from the boss so Renewing Fog can't heal it; taunt the boss right after each Mournful Blow.</li>
+</ul>
+<h2>Healers</h2>
+<ul>
+<li>One healer on the Foglurker tank.</li>
+<li>Top melee after every Wail.</li>
+<li>Healing cooldowns while a Horror is alive.</li>
+</ul>
+<h2>Melee</h2>
+<ul>
+<li>Watch threat right after Mournful Blow; let the taunt land before you go full speed.</li>
+<li>Never step out of the water.</li>
+<li>Switch to a Horror the moment it appears.</li>
+</ul>
+<h2>Ranged</h2>
+<ul>
+<li>Stand beyond 30 yd from the boss but within sight of your group in the mist.</li>
+<li>Horrors are top priority, then the boss.</li>
+</ul>
+<h2>Raid leader and consumables</h2>
+<ul>
+<li>Assign a Horror kill team and call where it spawned.</li>
+<li>Mark the Foglurker; warn everyone not to leave the lake.</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://worldofwarcraft.blizzard.com/en-gb/news/24315281/wow-forever-hotfixes-december-9-2026" target="_blank" rel="noopener">Blizzard hotfixes, 10 December 2026</a></li>
+<li><a href="https://conquestcapped.com/guides/wow-forever/old-gloomlurker/" target="_blank" rel="noopener">Conquest Capped: Old Gloomlurker</a></li>
+<li><a href="https://eu.forums.blizzard.com/en/wow/t/hyjal-summit-what-the-logs-show-about-each-boss-free-notes-all-13/649849" target="_blank" rel="noopener">Blizzard forums: what the logs show about each boss</a></li>
+<li><a href="https://bytetavern.com/wow-forever-hyjal-summit-raid-guide/" target="_blank" rel="noopener">ByteTavern: Hyjal Summit guide</a></li>
+</ul>
+</main>
+<footer>Feit men farlig &middot; WoW: Forever raid tactics &middot; Numbers include Blizzard's 10 December 2026 hotfix and may change with later tuning.</footer>
+</body>
+</html>

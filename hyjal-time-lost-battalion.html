@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hyjal Summit – Time-Lost Battalion</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#121417;--panel:#1b1f24;--panel2:#232931;--text:#e6e1d6;--muted:#a8a294;
+--gold:#d9b25f;--accent:#7fb3d5;--border:#333b45;--tldr:#2a2416;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{position:sticky;top:0;z-index:10;background:#0d0f12;border-bottom:1px solid var(--border)}
+.bar{max-width:1040px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.bar+.bar{padding-top:0}
+.brand{font-weight:700;color:var(--gold);text-decoration:none;margin-right:8px;white-space:nowrap}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:6px;font-size:14px}
+nav a:hover{color:var(--text);background:var(--panel2)}
+nav.raids a{font-weight:600}
+nav.raids a.active{color:var(--text);background:var(--panel2);box-shadow:inset 0 -2px 0 var(--gold)}
+nav.bosses a.active{color:#121417;background:var(--gold);font-weight:600}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:30px;line-height:1.25;margin:8px 0 4px;color:var(--gold)}
+h2{font-size:22px;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+h3{font-size:18px;margin:24px 0 8px}
+p,li{max-width:78ch}
+a{color:var(--accent)}
+strong{color:#fff}
+.meta{color:var(--muted);font-size:14px;margin:0 0 8px}
+.tldr{background:var(--tldr);border:1px solid #5a4a22;border-left:4px solid var(--gold);
+border-radius:8px;padding:4px 20px 12px;margin:20px 0 8px}
+.tldr h2{border:0;margin-top:14px;color:var(--gold)}
+.table-wrap{overflow-x:auto;margin:14px 0;border:1px solid var(--border);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--panel)}
+th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--border)}
+th{background:var(--panel2);color:var(--gold);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;color:#fff;min-width:9em}
+ul,ol{padding-left:22px}
+li{margin:3px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px 20px}
+.card h2{margin:0 0 2px;border:0;padding:0}
+.card h2 a{color:var(--gold);text-decoration:none}
+.card .sub{color:var(--muted);font-size:14px;margin:0 0 10px}
+.card ul{margin:0;padding-left:18px}
+footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
+@media (max-width:600px){header{position:static}h1{font-size:24px}body{font-size:15px}main{padding-top:16px}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar"><a class="brand" href="index.html">Feit men farlig &middot; Raids</a><nav class="raids"><a href="barrow-deeps.html">Barrow Deeps</a><a href="hyjal-summit.html" class="active">Hyjal Summit</a></nav></div>
+<div class="bar"><nav class="bosses"><a href="hyjal-summit.html">Overview</a><a href="hyjal-bandalar.html">Bandalar</a><a href="hyjal-ancient-of-decay.html">Ancient of Decay</a><a href="hyjal-time-lost-battalion.html" class="active">Battalion</a><a href="hyjal-sylvestris-dusksong.html">Sylvestris</a><a href="hyjal-old-gloomlurker.html">Gloomlurker</a><a href="hyjal-gharalis.html">Gharalis</a><a href="hyjal-kathris.html">Kathris</a><a href="hyjal-anara-chillwind.html">Anara</a><a href="hyjal-elder-minderel.html">Minderel</a><a href="hyjal-tracker-stillwind.html">Stillwind</a><a href="hyjal-council-of-thorns.html">Council</a><a href="hyjal-nythus.html">Nythus</a><a href="hyjal-wild-king.html">Wild King</a></nav></div>
+</header>
+<main>
+<h1>Hyjal Summit – Time-Lost Battalion</h1>
+<p class="meta">Updated Dec 12, 2026</p>
+<section class="tldr"><h2>TL;DR</h2>
+<ul>
+<li><strong>Three commanders in sequence:</strong> Vaelorian (demon hunter) → Basaltus (rock giant) → Astraea (dragon) → Vaelorian returns → all three finished one at a time.</li>
+<li><strong>Basaltus: never stand in front of him.</strong> Boulder Toss one-shots.</li>
+<li><strong>Spread 10 yd</strong> for Vaelorian's Chaotic Attack.</li>
+<li><strong>Walk fire out to the side</strong> (Chaos Brand); dispel Fel Kindling.</li>
+<li><strong>Astraea's shield (Prismatic Aegis):</strong> everyone breaks it fast; dodge the orbs.</li>
+<li><strong>Run out with Arcane Bloom,</strong> then get dispelled.</li>
+<li><strong>Off-tank taunts Vaelorian the instant he returns.</strong></li>
+</ul>
+<p>Read the rest for phases, numbers and role details.</p></section>
+
+<p>Verdant Labyrinth (east wing). 2 tanks, about 4.5–5 minutes. Fire, Arcane and Physical damage. Chaotic Attack and Phasic Rend were cut 10% on 10 December.</p>
+<h2>Phases</h2>
+<ol>
+<li><strong>Vaelorian</strong> alone, with soldiers. Basaltus joins at ~45%.</li>
+<li><strong>Basaltus</strong> with Vaelorian still up. Astraea joins at ~40%.</li>
+<li><strong>Astraea.</strong> At ~50% Vaelorian returns with the health he left with, and keeps his threat list.</li>
+<li><strong>Final:</strong> all three below half health. Kill them one at a time.</li>
+</ol>
+<h2>Abilities (post-nerf)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Commander</th>
+<th>Ability</th>
+<th>What it does</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vaelorian</td>
+<td>Fel Kindling</td>
+<td>1.5 s cast, 344 Fire around him, then a Magic debuff burning the target and nearby players for 515 Fire/s for 20 s</td>
+<td>Dispel; debuffed players step away</td>
+</tr>
+<tr>
+<td>Vaelorian</td>
+<td>Chaos Brand</td>
+<td>609–640 Fire/s for 8 s and drops Fel Fire patches (937/s)</td>
+<td>Walk the fire to the side; tank moves him off patches</td>
+</tr>
+<tr>
+<td>Vaelorian</td>
+<td>Metamorphosis</td>
+<td>3 s cast, demon form for 20 s, chaotic attacks</td>
+<td>Spread; tank cooldown</td>
+</tr>
+<tr>
+<td>Vaelorian</td>
+<td>Chaotic Attack</td>
+<td>Missiles on random players, ~1,265 Chaos in 10 yd</td>
+<td>10 yd between players</td>
+</tr>
+<tr>
+<td>Basaltus</td>
+<td>Boulder Toss</td>
+<td>2 s cast, boulder in the direction he faces; can one-shot</td>
+<td>Never stand in front</td>
+</tr>
+<tr>
+<td>Basaltus</td>
+<td>Avalanche Wave</td>
+<td>4 s cast, 625–1,250 Physical to the raid plus knock-up</td>
+<td>Unavoidable; heal up after</td>
+</tr>
+<tr>
+<td>Basaltus</td>
+<td>Curse of the Mountain</td>
+<td>Roots 10 s, 222–258 Shadow every 2 s</td>
+<td>Decurse; rooted player in a boulder lane first</td>
+</tr>
+<tr>
+<td>Astraea</td>
+<td>Arcane Bloom</td>
+<td>Magic; builds for 5 s, then bursts and throws nearby players</td>
+<td>Run out, then dispel</td>
+</tr>
+<tr>
+<td>Astraea</td>
+<td>Prismatic Aegis</td>
+<td>Shield absorbing 100,000; while up, missiles hit the raid for 2,284–2,402 Arcane and slow orbs chase players</td>
+<td>Burst the shield; dodge orbs</td>
+</tr>
+<tr>
+<td>Astraea</td>
+<td>Phasic Rend</td>
+<td>Arcane melee on the tank</td>
+<td>Keep the tank healed</td>
+</tr>
+<tr>
+<td>Soldiers</td>
+<td>Time-Lost Arrow</td>
+<td>Archers shoot players from up to 50 yd</td>
+<td>Cleave them while on the commander</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Tanks</h2>
+<ul>
+<li><strong>Main tank:</strong> hold the active commander; keep Vaelorian off Fel Fire and keep Basaltus facing an empty lane.</li>
+<li><strong>Off-tank:</strong> soldiers and the next commander as they join.</li>
+<li>Taunt Vaelorian immediately when he returns in phase 3.</li>
+</ul>
+<h2>Healers</h2>
+<ul>
+<li>Dispel Fel Kindling and Arcane Bloom quickly (Bloom only once the player is clear).</li>
+<li>Mages and Druids remove Curse of the Mountain.</li>
+<li>Top the raid after each Avalanche Wave; group heals during Prismatic Aegis.</li>
+</ul>
+<h2>Melee</h2>
+<ul>
+<li>Stay on the commander, cleave soldiers.</li>
+<li>Never in front of Basaltus. Switch to the shield when Prismatic Aegis goes up.</li>
+<li>Run out with Arcane Bloom or Chaos Brand.</li>
+</ul>
+<h2>Ranged</h2>
+<ul>
+<li>10 yd apart for Chaotic Attack.</li>
+<li>Help on soldiers (archers at range), then switch to the shield on Prismatic Aegis.</li>
+<li>Run out with Arcane Bloom or Chaos Brand; walk fire to the side.</li>
+</ul>
+<h2>Raid leader and consumables</h2>
+<ul>
+<li>Mark Basaltus's facing lane as a no-go zone.</li>
+<li>Fire Resistance Totem/Aura early (Vaelorian); decursers assigned for Curse of the Mountain.</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://worldofwarcraft.blizzard.com/en-gb/news/24315281/wow-forever-hotfixes-december-9-2026" target="_blank" rel="noopener">Blizzard hotfixes, 10 December 2026</a></li>
+<li><a href="https://conquestcapped.com/guides/wow-forever/time-lost-battalion/" target="_blank" rel="noopener">Conquest Capped: Time-Lost Battalion</a></li>
+<li><a href="https://bytetavern.com/wow-forever-hyjal-summit-raid-guide/" target="_blank" rel="noopener">ByteTavern: Hyjal Summit guide</a></li>
+</ul>
+</main>
+<footer>Feit men farlig &middot; WoW: Forever raid tactics &middot; Numbers include Blizzard's 10 December 2026 hotfix and may change with later tuning.</footer>
+</body>
+</html>

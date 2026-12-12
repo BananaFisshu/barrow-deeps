@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hyjal Summit – Bandalar</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#121417;--panel:#1b1f24;--panel2:#232931;--text:#e6e1d6;--muted:#a8a294;
+--gold:#d9b25f;--accent:#7fb3d5;--border:#333b45;--tldr:#2a2416;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{position:sticky;top:0;z-index:10;background:#0d0f12;border-bottom:1px solid var(--border)}
+.bar{max-width:1040px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.bar+.bar{padding-top:0}
+.brand{font-weight:700;color:var(--gold);text-decoration:none;margin-right:8px;white-space:nowrap}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:6px;font-size:14px}
+nav a:hover{color:var(--text);background:var(--panel2)}
+nav.raids a{font-weight:600}
+nav.raids a.active{color:var(--text);background:var(--panel2);box-shadow:inset 0 -2px 0 var(--gold)}
+nav.bosses a.active{color:#121417;background:var(--gold);font-weight:600}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:30px;line-height:1.25;margin:8px 0 4px;color:var(--gold)}
+h2{font-size:22px;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+h3{font-size:18px;margin:24px 0 8px}
+p,li{max-width:78ch}
+a{color:var(--accent)}
+strong{color:#fff}
+.meta{color:var(--muted);font-size:14px;margin:0 0 8px}
+.tldr{background:var(--tldr);border:1px solid #5a4a22;border-left:4px solid var(--gold);
+border-radius:8px;padding:4px 20px 12px;margin:20px 0 8px}
+.tldr h2{border:0;margin-top:14px;color:var(--gold)}
+.table-wrap{overflow-x:auto;margin:14px 0;border:1px solid var(--border);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--panel)}
+th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--border)}
+th{background:var(--panel2);color:var(--gold);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;color:#fff;min-width:9em}
+ul,ol{padding-left:22px}
+li{margin:3px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px 20px}
+.card h2{margin:0 0 2px;border:0;padding:0}
+.card h2 a{color:var(--gold);text-decoration:none}
+.card .sub{color:var(--muted);font-size:14px;margin:0 0 10px}
+.card ul{margin:0;padding-left:18px}
+footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
+@media (max-width:600px){header{position:static}h1{font-size:24px}body{font-size:15px}main{padding-top:16px}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar"><a class="brand" href="index.html">Feit men farlig &middot; Raids</a><nav class="raids"><a href="barrow-deeps.html">Barrow Deeps</a><a href="hyjal-summit.html" class="active">Hyjal Summit</a></nav></div>
+<div class="bar"><nav class="bosses"><a href="hyjal-summit.html">Overview</a><a href="hyjal-bandalar.html" class="active">Bandalar</a><a href="hyjal-ancient-of-decay.html">Ancient of Decay</a><a href="hyjal-time-lost-battalion.html">Battalion</a><a href="hyjal-sylvestris-dusksong.html">Sylvestris</a><a href="hyjal-old-gloomlurker.html">Gloomlurker</a><a href="hyjal-gharalis.html">Gharalis</a><a href="hyjal-kathris.html">Kathris</a><a href="hyjal-anara-chillwind.html">Anara</a><a href="hyjal-elder-minderel.html">Minderel</a><a href="hyjal-tracker-stillwind.html">Stillwind</a><a href="hyjal-council-of-thorns.html">Council</a><a href="hyjal-nythus.html">Nythus</a><a href="hyjal-wild-king.html">Wild King</a></nav></div>
+</header>
+<main>
+<h1>Hyjal Summit – Bandalar</h1>
+<p class="meta">Updated Dec 12, 2026</p>
+<section class="tldr"><h2>TL;DR</h2>
+<ul>
+<li><strong>Fixed 60-second loop:</strong> Treants → roots → bombs, repeat until he dies.</li>
+<li><strong>Nobody but the tank in front:</strong> Wild Slash is a big Nature cone every ~20 s.</li>
+<li><strong>Treants:</strong> off-tank drags each wave of 7 onto the boss; everyone cleaves them down before the next wave.</li>
+<li><strong>Heaven's Wrath (3 players):</strong> run 10+ yd from everyone. One bomb is survivable, two stacked kill.</li>
+<li><strong>Dispel Entangling Roots fast,</strong> marked players first.</li>
+<li><strong>Bring:</strong> Nature resistance (totem, Aspect of the Wild).</li>
+</ul>
+<p>Read the rest for timers, numbers and role details.</p></section>
+
+<p>First boss of the raid, on the Rootspire platform. 2 tanks, 4–5 healers. About 3 minutes for a geared raid, longer for fresh groups. Nature damage. After the 10 December nerf he and his Treants have 20% less health (Bandalar ~1.5M, was ~1.9M) and Thorns Aura hits 15% softer.</p>
+<h2>Abilities (post-nerf)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Ability</th>
+<th>Timer</th>
+<th>What it does</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Force of Nature</td>
+<td>First at ~15–20 s, then every minute; 10 s channel</td>
+<td>Wakes 7 Treants (~29k HP each) around the platform edge</td>
+<td>Off-tank gathers them on the boss; AoE them down</td>
+</tr>
+<tr>
+<td>Entangling Roots</td>
+<td>First at ~45 s, then every minute; 3 s cast</td>
+<td>Roots up to 5 players for 9 s with Nature damage. Magic</td>
+<td>Dispel at once, Heaven's Wrath targets first</td>
+</tr>
+<tr>
+<td>Heaven's Wrath</td>
+<td>First at ~48 s, then every minute</td>
+<td>Marks 3 players; ~5 s later 2,980 Nature to them and anyone within 10 yd. Cannot be dispelled</td>
+<td>Marked players run apart, 10+ yd from everyone</td>
+</tr>
+<tr>
+<td>Wild Slash</td>
+<td>1 s cast, ~every 20 s</td>
+<td>5,311 Nature in a 15 yd frontal cone</td>
+<td>Boss faces away from the raid</td>
+</tr>
+<tr>
+<td>Thorns Aura</td>
+<td>Passive</td>
+<td>146 Nature back to each melee attacker per hit</td>
+<td>Steady healing on melee</td>
+</tr>
+<tr>
+<td>Tranquility / Barkskin</td>
+<td>Rare</td>
+<td>Self-heal and absorb; not seen in early kills</td>
+<td>Interrupt / keep hitting</td>
+</tr>
+</tbody>
+</table></div>
+<p>Four friendly druids help during the fight: Savage Guidance (−5% damage taken) and Lunar Guidance (+15% damage done).</p>
+<h2>Tank</h2>
+<ul>
+<li><strong>Main tank:</strong> hold Bandalar at the rim, facing away from the raid. Keep a cooldown (Last Stand, Shield Wall, Templar's Bulwark) for when Wild Slash lands on low health.</li>
+<li><strong>Off-tank:</strong> pick up every Treant as it wakes and drag it onto Bandalar so cleave hits both. Get threat before the raid AoEs.</li>
+<li>Healers often pull Treant aggro first: Paladins keep Blessing of Protection ready.</li>
+</ul>
+<h2>Healers</h2>
+<ul>
+<li>Pre-assign: 2–3 on the boss tank, 2 on the Treant tank and raid.</li>
+<li>Dispel Entangling Roots immediately, starting with anyone who also has Heaven's Wrath.</li>
+<li>Bouncing heals (Chain Heal, Prayer of Mending) for tanks and melee; save big heals for the bomb explosions.</li>
+<li>Spread ~10 yd apart on the lower half of the platform.</li>
+</ul>
+<h2>Melee</h2>
+<ul>
+<li>Stay behind the boss, out of Wild Slash.</li>
+<li>Thorns hits you on every swing; in weaker groups, melee hit the Treants and leave the boss to ranged.</li>
+<li>Marked by Heaven's Wrath: you have ~5 s, leave the melee group at once toward the platform edge.</li>
+</ul>
+<h2>Ranged</h2>
+<ul>
+<li>Spread ~10 yd apart so bombs never overlap.</li>
+<li>Treants first in every wave; AoE and cleave hit Bandalar for free.</li>
+<li>Don't open on the boss until the tank has threat.</li>
+</ul>
+<h2>Raid leader and consumables</h2>
+<ul>
+<li>Assign Treant tank and root dispellers before the pull.</li>
+<li>Nature Resistance Totem, Aspect of the Wild; Greater Nature Protection Potion for tanks.</li>
+<li>Engineers: Goblin Sapper Charges or dynamite on Treant packs.</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://worldofwarcraft.blizzard.com/en-gb/news/24315281/wow-forever-hotfixes-december-9-2026" target="_blank" rel="noopener">Blizzard hotfixes, 10 December 2026</a></li>
+<li><a href="https://conquestcapped.com/guides/wow-forever/bandalar/" target="_blank" rel="noopener">Conquest Capped: Bandalar</a></li>
+<li><a href="https://www.method.gg/wow-forever/raids/hyjal-summit/bandalar" target="_blank" rel="noopener">Method: Bandalar</a></li>
+<li><a href="https://umbralmarket.com/forever/guides/hyjal-summit/bandalar" target="_blank" rel="noopener">Umbral Market: Bandalar</a></li>
+<li><a href="https://www.warcrafttavern.com/forever/guides/bandalar/" target="_blank" rel="noopener">Warcraft Tavern: Bandalar</a></li>
+</ul>
+</main>
+<footer>Feit men farlig &middot; WoW: Forever raid tactics &middot; Numbers include Blizzard's 10 December 2026 hotfix and may change with later tuning.</footer>
+</body>
+</html>

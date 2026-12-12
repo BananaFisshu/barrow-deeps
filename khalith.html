@@ -13,12 +13,15 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--text);
 font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 header{position:sticky;top:0;z-index:10;background:#0d0f12;border-bottom:1px solid var(--border)}
-.bar{max-width:1040px;margin:0 auto;padding:10px 16px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.bar{max-width:1040px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.bar+.bar{padding-top:0}
 .brand{font-weight:700;color:var(--gold);text-decoration:none;margin-right:8px;white-space:nowrap}
 nav{display:flex;flex-wrap:wrap;gap:4px}
 nav a{color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:6px;font-size:14px}
 nav a:hover{color:var(--text);background:var(--panel2)}
-nav a.active{color:#121417;background:var(--gold);font-weight:600}
+nav.raids a{font-weight:600}
+nav.raids a.active{color:var(--text);background:var(--panel2);box-shadow:inset 0 -2px 0 var(--gold)}
+nav.bosses a.active{color:#121417;background:var(--gold);font-weight:600}
 main{max-width:1040px;margin:0 auto;padding:24px 16px 64px}
 h1{font-size:30px;line-height:1.25;margin:8px 0 4px;color:var(--gold)}
 h2{font-size:22px;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--border)}
@@ -38,12 +41,21 @@ tr:last-child td{border-bottom:0}
 td:first-child{font-weight:600;color:#fff;min-width:9em}
 ul,ol{padding-left:22px}
 li{margin:3px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px 20px}
+.card h2{margin:0 0 2px;border:0;padding:0}
+.card h2 a{color:var(--gold);text-decoration:none}
+.card .sub{color:var(--muted);font-size:14px;margin:0 0 10px}
+.card ul{margin:0;padding-left:18px}
 footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
-@media (max-width:600px){h1{font-size:24px}body{font-size:15px}main{padding-top:16px}}
+@media (max-width:600px){header{position:static}h1{font-size:24px}body{font-size:15px}main{padding-top:16px}}
 </style>
 </head>
 <body>
-<header><div class="bar"><a class="brand" href="index.html">Barrow Deeps</a><nav><a href="index.html">Overview</a><a href="chillhowl.html">Chillhowl</a><a href="elder-tangleclaw.html">Elder Tangleclaw</a><a href="khalith.html" class="active">Khalith</a><a href="well-of-sorrow.html">Well of Sorrow</a><a href="amethrax.html">Amethrax</a></nav></div></header>
+<header>
+<div class="bar"><a class="brand" href="index.html">Feit men farlig &middot; Raids</a><nav class="raids"><a href="barrow-deeps.html" class="active">Barrow Deeps</a><a href="hyjal-summit.html">Hyjal Summit</a></nav></div>
+<div class="bar"><nav class="bosses"><a href="barrow-deeps.html">Overview</a><a href="chillhowl.html">Chillhowl</a><a href="elder-tangleclaw.html">Elder Tangleclaw</a><a href="khalith.html" class="active">Khalith</a><a href="well-of-sorrow.html">Well of Sorrow</a><a href="amethrax.html">Amethrax</a></nav></div>
+</header>
 <main>
 <h1>Barrow Deeps – Khalith the Dreadspinner</h1>
 <p class="meta">Updated Dec 11, 2026</p>
@@ -141,8 +153,6 @@ footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:
 <li>Greater Nature Protection Potion for everyone; Greater Stoneshield Potion for the tank.</li>
 <li>Call cocoons and call it out if the slow falls off.</li>
 </ul>
-<h2>Loot</h2>
-<p>Corrupted Dreadspinner Shard (door key part). Boss-specific epics are not confirmed yet.</p>
 <h2>Sources</h2>
 <ul>
 <li><a href="https://worldofwarcraft.blizzard.com/en-gb/news/24315281/wow-forever-hotfixes-december-9-2026" target="_blank" rel="noopener">Blizzard hotfixes, 10 December 2026</a></li>
@@ -151,6 +161,6 @@ footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:
 <li><a href="https://www.youtube.com/watch?v=h7NFumzqjhs" target="_blank" rel="noopener">Kesslive week 1 video</a></li>
 </ul>
 </main>
-<footer>Feit men farlig &middot; Barrow Deeps tactics &middot; Numbers include Blizzard's 10 December 2026 hotfix and may change with later tuning.</footer>
+<footer>Feit men farlig &middot; WoW: Forever raid tactics &middot; Numbers include Blizzard's 10 December 2026 hotfix and may change with later tuning.</footer>
 </body>
 </html>

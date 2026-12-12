@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hyjal Summit – Tracker Stillwind</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#121417;--panel:#1b1f24;--panel2:#232931;--text:#e6e1d6;--muted:#a8a294;
+--gold:#d9b25f;--accent:#7fb3d5;--border:#333b45;--tldr:#2a2416;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{position:sticky;top:0;z-index:10;background:#0d0f12;border-bottom:1px solid var(--border)}
+.bar{max-width:1040px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.bar+.bar{padding-top:0}
+.brand{font-weight:700;color:var(--gold);text-decoration:none;margin-right:8px;white-space:nowrap}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:6px;font-size:14px}
+nav a:hover{color:var(--text);background:var(--panel2)}
+nav.raids a{font-weight:600}
+nav.raids a.active{color:var(--text);background:var(--panel2);box-shadow:inset 0 -2px 0 var(--gold)}
+nav.bosses a.active{color:#121417;background:var(--gold);font-weight:600}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:30px;line-height:1.25;margin:8px 0 4px;color:var(--gold)}
+h2{font-size:22px;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+h3{font-size:18px;margin:24px 0 8px}
+p,li{max-width:78ch}
+a{color:var(--accent)}
+strong{color:#fff}
+.meta{color:var(--muted);font-size:14px;margin:0 0 8px}
+.tldr{background:var(--tldr);border:1px solid #5a4a22;border-left:4px solid var(--gold);
+border-radius:8px;padding:4px 20px 12px;margin:20px 0 8px}
+.tldr h2{border:0;margin-top:14px;color:var(--gold)}
+.table-wrap{overflow-x:auto;margin:14px 0;border:1px solid var(--border);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--panel)}
+th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--border)}
+th{background:var(--panel2);color:var(--gold);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;color:#fff;min-width:9em}
+ul,ol{padding-left:22px}
+li{margin:3px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px 20px}
+.card h2{margin:0 0 2px;border:0;padding:0}
+.card h2 a{color:var(--gold);text-decoration:none}
+.card .sub{color:var(--muted);font-size:14px;margin:0 0 10px}
+.card ul{margin:0;padding-left:18px}
+footer{max-width:1040px;margin:0 auto;padding:16px;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
+@media (max-width:600px){header{position:static}h1{font-size:24px}body{font-size:15px}main{padding-top:16px}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar"><a class="brand" href="index.html">Feit men farlig &middot; Raids</a><nav class="raids"><a href="barrow-deeps.html">Barrow Deeps</a><a href="hyjal-summit.html" class="active">Hyjal Summit</a></nav></div>
+<div class="bar"><nav class="bosses"><a href="hyjal-summit.html">Overview</a><a href="hyjal-bandalar.html">Bandalar</a><a href="hyjal-ancient-of-decay.html">Ancient of Decay</a><a href="hyjal-time-lost-battalion.html">Battalion</a><a href="hyjal-sylvestris-dusksong.html">Sylvestris</a><a href="hyjal-old-gloomlurker.html">Gloomlurker</a><a href="hyjal-gharalis.html">Gharalis</a><a href="hyjal-kathris.html">Kathris</a><a href="hyjal-anara-chillwind.html">Anara</a><a href="hyjal-elder-minderel.html">Minderel</a><a href="hyjal-tracker-stillwind.html" class="active">Stillwind</a><a href="hyjal-council-of-thorns.html">Council</a><a href="hyjal-nythus.html">Nythus</a><a href="hyjal-wild-king.html">Wild King</a></nav></div>
+</header>
+<main>
+<h1>Hyjal Summit – Tracker Stillwind</h1>
+<p class="meta">Updated Dec 12, 2026</p>
+<section class="tldr"><h2>TL;DR</h2>
+<ul>
+<li><strong>Berserk at 4:30:</strong> this is a DPS race. Cooldowns and potions for the last 20%.</li>
+<li><strong>Howling Wind: regroup in the middle and walk INTO the push.</strong> Getting blown off the plateau kills you.</li>
+<li><strong>Freezing Arrow traps stay all fight:</strong> walk away from your own trap, never pull the boss onto them.</li>
+<li><strong>Multi-Shot is a cone on a random player:</strong> sidestep it.</li>
+<li><strong>Tanks swap on every Pierce Armor</strong> (−75% armor).</li>
+<li><strong>Heal the Serrated Barb target first.</strong></li>
+</ul>
+<p>Read the rest for numbers and role details.</p></section>
+
+<p>Southern Peaks (south wing), on a windy plateau. 2 tanks, about 3.5 minutes. Physical and Frost damage. Only the general 25% melee cut applied on 10 December. He switches between bow and blades during the fight.</p>
+<h2>Abilities</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Ability</th>
+<th>What it does</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Multi-Shot</td>
+<td>4 s channel on a random player; cone, 1,484–1,640 Physical per second</td>
+<td>Sidestep the cone</td>
+</tr>
+<tr>
+<td>Freezing Arrow</td>
+<td>1 s cast; traps under several players, armed after 3 s. Touching one: 6 s freeze, 1,900–2,100 Frost, then a slowing ice patch (156 Frost every 2 s). Traps last all fight</td>
+<td>Walk away from your trap; keep the floor usable</td>
+</tr>
+<tr>
+<td>Howling Wind</td>
+<td>3 s cast; a light push, then a hard push. Off the plateau = dead. He takes no damage while it blows</td>
+<td>Regroup mid, walk against it while it's weak</td>
+</tr>
+<tr>
+<td>Serrated Barb</td>
+<td>0.5 s cast on a random player, 2,226–2,460 Physical then 1,066–1,121 every 3 s for 15 s</td>
+<td>Heal that player first</td>
+</tr>
+<tr>
+<td>Pierce Armor</td>
+<td>1,093 Physical on the tank, −75% armor for 15 s</td>
+<td>Tank swap; Shield Block for these</td>
+</tr>
+<tr>
+<td>Biting Chill</td>
+<td>133 Frost every 3 s, 10% slower movement</td>
+<td>Background healing</td>
+</tr>
+<tr>
+<td>Berserk</td>
+<td>4:30</td>
+<td>Kill before it</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Tanks</h2>
+<ul>
+<li>Hold him mid-plateau, away from the edge and the entrance.</li>
+<li>Swap on every Pierce Armor; save Shield Block for those hits.</li>
+<li>Never drag him onto traps.</li>
+</ul>
+<h2>Healers</h2>
+<ul>
+<li>Serrated Barb target first.</li>
+<li>Top up frozen players before the next Multi-Shot.</li>
+<li>Stay near the group so Howling Wind doesn't separate you.</li>
+</ul>
+<h2>Melee</h2>
+<ul>
+<li>Stand at his side, not behind; step out of the Multi-Shot cone.</li>
+<li>Stop and regroup mid on Howling Wind.</li>
+</ul>
+<h2>Ranged</h2>
+<ul>
+<li>Stand closer than usual: the cone is narrower near him.</li>
+<li>Stop attacking during Howling Wind (he takes no damage) and walk into the push.</li>
+<li>Walk away from your own Freezing Arrow trap.</li>
+</ul>
+<h2>Raid leader and consumables</h2>
+<ul>
+<li>Frost Resistance Totem/Aura helps with traps and Biting Chill.</li>
+<li>Bloodlust-style cooldowns and potions for the last 20%; call the 4:30 berserk.</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://conquestcapped.com/guides/wow-forever/tracker-stillwind/" target="_blank" rel="noopener">Conquest Capped: Tracker Stillwind</a></li>
+<li><a href="https://eu.forums.blizzard.com/en/wow/t/hyjal-summit-what-the-logs-show-about-each-boss-free-notes-all-13/649849" target="_blank" rel="noopener">Blizzard forums: what the logs show about each boss</a></li>
+<li><a href="https://bytetavern.com/wow-forever-hyjal-summit-raid-guide/" target="_blank" rel="noopener">ByteTavern: Hyjal Summit guide</a></li>
+</ul>
+</main>
+<footer>Feit men farlig &middot; WoW: Forever raid tactics &middot; Numbers include Blizzard's 10 December 2026 hotfix and may change with later tuning.</footer>
+</body>
+</html>

@@ -1,6 +1,6 @@
-# Barrow Deeps raid tactics
+# Feit men farlig raid tactics
 
-Static site with Feit men farlig's tactics for the Barrow Deeps raid in WoW: Forever.
+Static site with Feit men farlig's tactics for Barrow Deeps and Hyjal Summit in WoW: Forever.
 
 Pages:
 
